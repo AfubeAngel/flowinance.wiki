@@ -2,14 +2,6 @@
 
 Welcome to the Flowinance Wiki! This is your go-to resource for understanding the project, its architecture, and how it handles data.
 
-## Table of Contents
-- [What is the project?](#what-is-the-project)
-- [Data Handling](#how-is-the-data-handled)
-- [Architecture](#what-is-the-architecture-of-flowinance)
-- [Tools Used](#what-tools-are-being-used-and-for-what-purposes)
-- [API Documentation (Planned)](#api-documentation-planned)
-
-
 <br>
 
 ## What is the project? 🚀
