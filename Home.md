@@ -42,8 +42,6 @@ The architecture of Flowinance is designed for scalability and maintainability, 
 
 Here’s a rundown of the essential tools and technologies used in Flowinance:
 
-Here’s a rundown of the essential tools and technologies used in Flowinance:
-
 - **Next.js**: The core framework for building the frontend interface with support for server-side rendering.
 - **Tailwind CSS**: A utility-first CSS framework that allows for rapid UI development with customizable design elements.
 - **Supabase**: Provides backend services, including authentication and database management.
